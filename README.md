@@ -42,4 +42,5 @@ Projeto desenvolvido como parte do meu portfólio profissional, demonstrando a a
 
 ## 📷 Preview
 
+![Dashboard](dashboard.png)
 
