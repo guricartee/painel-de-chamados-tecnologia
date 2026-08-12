@@ -42,5 +42,5 @@ Projeto desenvolvido como parte do meu portfólio profissional, demonstrando a a
 
 ## 📷 Preview
 
-![Dashboard](painel-de-chamados.png)
+![Dashboard](painel-chamados.png)
 
